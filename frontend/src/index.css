@@ -1,1 +1,42 @@
-@import "tailwindcss"
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+	color-scheme: light;
+	--font-sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+	--font-display: "DM Serif Display", ui-serif, Georgia, serif;
+	--surface: #ffffff;
+	--surface-muted: #f4f6f9;
+	--ink-strong: #0f172a;
+	--ink: #1f2a44;
+	--ink-muted: #5c6b85;
+	--accent: #2867ff;
+	--accent-soft: #e8efff;
+	--success: #0f766e;
+	--warning: #b45309;
+	--danger: #b91c1c;
+	--shadow-soft: 0 14px 30px rgba(15, 23, 42, 0.08);
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-sans);
+	color: var(--ink);
+	background:
+		radial-gradient(circle at 15% 20%, rgba(40, 103, 255, 0.15), transparent 45%),
+		radial-gradient(circle at 85% 10%, rgba(15, 118, 110, 0.15), transparent 50%),
+		linear-gradient(180deg, #f7f9fc 0%, #eef2f8 100%);
+	min-height: 100vh;
+}
+
+#root {
+	min-height: 100vh;
+}
+
+.text-display {
+	font-family: var(--font-display);
+}
